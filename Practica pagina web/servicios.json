@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Alojamiento de aplicaciones",
+    "modelo": "PaaS",
+    "descripcion": "Despliega código sin administrar todo el sistema.",
+    "uso": "Publicación de aplicaciones web y APIs"
+  },
+  {
+    "nombre": "Almacenamiento de objetos",
+    "modelo": "IaaS",
+    "descripcion": "Conserva archivos con acceso controlado.",
+    "uso": "Respaldos y archivos estáticos"
+  },
+  {
+    "nombre": "Correo institucional",
+    "modelo": "SaaS",
+    "descripcion": "Aplicación completa accesible desde navegador.",
+    "uso": "Comunicación y gestión diaria"
+  },
+  {
+    "nombre": "Monitoreo y telemetría en la nube",
+    "modelo": "SaaS / PaaS",
+    "descripcion": "Recibe y visualiza métricas de sensores y alertas en tiempo real desde cualquier dispositivo.",
+    "uso": "Supervisión remota de estaciones ambientales"
+  }
+]

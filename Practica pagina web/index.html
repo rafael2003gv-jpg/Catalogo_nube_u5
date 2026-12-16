@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Infraestructura Cloud para Monitoreo Ambiental</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#servicios" class="skip-link">Saltar a los servicios</a>
+
+  <header>
+    <p class="etiqueta">Unidad 5 · Arquitectura en la Nube</p>
+    <h1>Servicios Cloud para Monitoreo Ambiental</h1>
+    <p class="subtitulo">Catálogo de modelos de servicio utilizados para alojar, respaldar y operar sistemas conectados.</p>
+  </header>
+
+  <main>
+    <div class="barra-estado">
+      <p id="estado" class="estado" role="status" aria-live="polite">Cargando servicios…</p>
+      <button id="btn-recargar" type="button">Actualizar catálogo</button>
+    </div>
+
+    <section id="servicios" class="grid" aria-label="Lista de servicios en la nube"></section>
+  </main>
+
+  <footer>
+    <p>Práctica Unidad 5 · Sitio estático con consumo JSON y diseño adaptable</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
